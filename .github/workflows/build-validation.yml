@@ -28,7 +28,7 @@ jobs:
         dotnet-version: ${{ env.DOTNET_VERSION }}
 
     - name: Install dependencies
-      run: dotnet restore
+      run: dotnet restore GitHubActions/GitHubActions.csproj
       
     - name: Build
-      run: dotnet build --configuration Release --no-restore
+      run: dotnet build GitHubActions/GitHubActions.csproj --configuration Release --no-restore
